@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Service - Trivium</title>
+    <meta name="description" id="page-description" content="Trivium Service - Professional solutions for your business needs.">
+    <meta name="keywords" id="page-keywords" content="Trivium, service, solutions, expertise">
+    <meta name="author" content="Trivium Team">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" id="og-url" content="">
+    <meta property="og:title" id="og-title" content="">
+    <meta property="og:description" id="og-description" content="">
+    <meta property="og:image" content="https://trivium-demo.netlify.app/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" id="twitter-url" content="">
+    <meta property="twitter:title" id="twitter-title" content="">
+    <meta property="twitter:description" id="twitter-description" content="">
+    <meta property="twitter:image" content="https://trivium-demo.netlify.app/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    
+    <!-- Preload critical resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"></noscript>
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/service-page.css">
+    
+    <!-- GSAP Animation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Trivium</span>
+            </a>
+            <ul class="nav-menu">
+                <!-- Navigation links will be loaded from JSON -->
+            </ul>  
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="service-hero" id="service-hero">
+        <div class="service-hero-container">
+            <div class="service-hero-content">
+                <div class="service-breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <a href="services.html">Services</a>
+                    <span>/</span>
+                    <span id="service-name">Service</span>
+                </div>
+                <h1 class="service-hero-title" id="service-title">Service Title</h1>
+                <p class="service-hero-subtitle" id="service-subtitle">Service Subtitle</p>
+                <p class="service-hero-description" id="service-description">Service description will be loaded here.</p>
+                <div class="service-hero-cta">
+                    <a href="#contact" class="cta-button primary">Get Quote</a>
+                    <a href="#services" class="cta-button secondary">Our Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="process-container">
+            <div class="section-header">
+                <h2 class="section-title" id="process-title">Our Process</h2>
+                <p class="section-subtitle" id="process-subtitle">A systematic approach to delivering exceptional results</p>
+            </div>
+            
+            <div class="process-timeline" id="process-timeline">
+                <!-- Process steps will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="section-header">
+                <h2 class="section-title" id="contact-title">Ready to Transform?</h2>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-description" id="contact-description">Let's discuss how Trivium can revolutionize your business. Our team of experts is ready to turn your vision into reality.</p>
+                    
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3624.5!2d46.6753!3d24.7136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2ee2b5c5c5c5c5%3A0x5c5c5c5c5c5c5c5c!2sRiyadh%2C%20Saudi%20Arabia!5e0!3m2!1sen!2s!4v1640995200000!5m2!1sen!2s" allowfullscreen="" loading="lazy" title="Trivium Office Location"></iframe>
+                    </div>
+                </div>
+                
+                <form class="contact-form" name="contact" netlify>
+                    <input type="hidden" name="form-name" value="contact">
+                    <input type="hidden" name="service" id="form-service" value="">
+                    
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <select name="service" id="service-select" required>
+                            <option value="">Select Service</option>
+                            <option value="construction">Construction</option>
+                            <option value="trading">Trading</option>
+                            <option value="manufacturing">Manufacturing</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Tell us about your project" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Start Your Project</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">Loading...</div>
+                    <p class="footer-description">Loading...</p>
+                </div>
+                <!-- Footer sections will be loaded from JSON -->
+            </div>
+            <div class="footer-bottom">
+                <p>Loading...</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Content Data -->
+    <script src="../scripts/content-data.js"></script>
+    <!-- Service Data -->
+    <script src="../scripts/service-data.js"></script>
+    <!-- JavaScript -->
+    <script src="../scripts/service-page.js"></script>
+</body>
+</html>

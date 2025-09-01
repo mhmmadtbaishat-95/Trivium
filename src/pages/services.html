@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Trivium</title>
+    <meta name="description" content="Discover Trivium's comprehensive services in Construction, Trading, and Manufacturing. Expert solutions for your business needs.">
+    <meta name="keywords" content="Trivium, services, construction, trading, manufacturing, solutions, expertise">
+    <meta name="author" content="Trivium Team">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://trivium-demo.netlify.app/services.html">
+    <meta property="og:title" content="Our Services - Trivium">
+    <meta property="og:description" content="Discover Trivium's comprehensive services in Construction, Trading, and Manufacturing">
+    <meta property="og:image" content="https://trivium-demo.netlify.app/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://trivium-demo.netlify.app/services.html">
+    <meta property="twitter:title" content="Our Services - Trivium">
+    <meta property="twitter:description" content="Discover Trivium's comprehensive services in Construction, Trading, and Manufacturing">
+    <meta property="twitter:image" content="https://trivium-demo.netlify.app/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    
+    <!-- Preload critical resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"></noscript>
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/services.css">
+    
+    <!-- GSAP Animation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="https://via.placeholder.com/120x40/0066cc/ffffff?text=TRIVIUM" alt="Trivium Logo" class="logo-image">
+                <span class="logo-text">Trivium</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link active">Services</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="services-hero">
+        <div class="services-hero-container">
+            <div class="services-hero-content">
+                <h1 class="services-hero-title">Our Services</h1>
+                <p class="services-hero-subtitle">Comprehensive solutions across three core sectors</p>
+                <p class="services-hero-description">We deliver excellence in Construction, Trading, and Manufacturing with innovative approaches and sustainable practices.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-overview">
+        <div class="services-overview-container">
+            <div class="services-grid">
+                <!-- Construction Service -->
+                <div class="service-card" data-service="construction">
+                    <div class="service-card-header">
+                        <div class="service-number">01</div>
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="service-card-content">
+                        <h3 class="service-card-title">Construction</h3>
+                        <p class="service-card-description">From residential complexes to commercial towers, we deliver construction excellence with sustainable practices and cutting-edge technology.</p>
+                        <a href="#construction-details" class="service-card-link">
+                            Learn More
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Trading Service -->
+                <div class="service-card" data-service="trading">
+                    <div class="service-card-header">
+                        <div class="service-number">02</div>
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor">
+                                <path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="service-card-content">
+                        <h3 class="service-card-title">Trading</h3>
+                        <p class="service-card-description">Navigate the complexities of international trade with our comprehensive trading solutions and global market expertise.</p>
+                        <a href="#trading-details" class="service-card-link">
+                            Learn More
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Manufacturing Service -->
+                <div class="service-card" data-service="manufacturing">
+                    <div class="service-card-header">
+                        <div class="service-number">03</div>
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="service-card-content">
+                        <h3 class="service-card-title">Manufacturing</h3>
+                        <p class="service-card-description">Transform your production with smart manufacturing, automation, and process optimization for maximum efficiency.</p>
+                        <a href="#manufacturing-details" class="service-card-link">
+                            Learn More
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Details Sections -->
+    <section id="construction-details" class="service-details">
+        <div class="service-details-container">
+            <div class="service-details-content">
+                <div class="service-details-text">
+                    <h2 class="service-details-title">Construction Excellence</h2>
+                    <p class="service-details-subtitle">Building Tomorrow's Infrastructure</p>
+                    <div class="service-details-description">
+                        <p>Our construction division specializes in delivering world-class infrastructure projects that stand the test of time. From residential complexes to commercial towers, we combine traditional craftsmanship with cutting-edge technology.</p>
+                        
+                        <h4>Our Construction Services:</h4>
+                        <ul class="service-features">
+                            <li>Residential & Commercial Construction</li>
+                            <li>Infrastructure Development</li>
+                            <li>Project Management & Planning</li>
+                            <li>Sustainable Building Solutions</li>
+                            <li>Quality Assurance & Control</li>
+                            <li>Safety Management Systems</li>
+                        </ul>
+
+                        <h4>Why Choose Trivium Construction:</h4>
+                        <ul class="service-benefits">
+                            <li>Over 15 years of construction expertise</li>
+                            <li>LEED-certified sustainable practices</li>
+                            <li>Advanced BIM technology integration</li>
+                            <li>24/7 project monitoring and support</li>
+                            <li>Comprehensive warranty programs</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-details-image">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Construction Services" class="service-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trading-details" class="service-details">
+        <div class="service-details-container">
+            <div class="service-details-content">
+                <div class="service-details-text">
+                    <h2 class="service-details-title">Global Trading Solutions</h2>
+                    <p class="service-details-subtitle">Connecting Markets Worldwide</p>
+                    <div class="service-details-description">
+                        <p>Our trading division provides comprehensive solutions for international commerce, helping businesses navigate complex global markets with confidence and efficiency.</p>
+                        
+                        <h4>Our Trading Services:</h4>
+                        <ul class="service-features">
+                            <li>International Trade Facilitation</li>
+                            <li>Supply Chain Management</li>
+                            <li>Commodity Trading & Analysis</li>
+                            <li>Logistics & Distribution</li>
+                            <li>Market Research & Intelligence</li>
+                            <li>Risk Management Solutions</li>
+                        </ul>
+
+                        <h4>Global Reach & Expertise:</h4>
+                        <ul class="service-benefits">
+                            <li>Operations in 50+ countries</li>
+                            <li>Multilingual support team</li>
+                            <li>Real-time market analysis</li>
+                            <li>Customized trading strategies</li>
+                            <li>Compliance & regulatory expertise</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-details-image">
+                    <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Trading Services" class="service-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="manufacturing-details" class="service-details">
+        <div class="service-details-container">
+            <div class="service-details-content">
+                <div class="service-details-text">
+                    <h2 class="service-details-title">Advanced Manufacturing</h2>
+                    <p class="service-details-subtitle">Smart Production Solutions</p>
+                    <div class="service-details-description">
+                        <p>Transform your production capabilities with our advanced manufacturing solutions. We integrate automation, AI, and process optimization to maximize efficiency and quality.</p>
+                        
+                        <h4>Our Manufacturing Services:</h4>
+                        <ul class="service-features">
+                            <li>Smart Manufacturing Systems</li>
+                            <li>Process Automation & Robotics</li>
+                            <li>Quality Control & Testing</li>
+                            <li>Production Optimization</li>
+                            <li>Equipment Integration</li>
+                            <li>Training & Support Programs</li>
+                        </ul>
+
+                        <h4>Manufacturing Excellence:</h4>
+                        <ul class="service-benefits">
+                            <li>Industry 4.0 implementation</li>
+                            <li>IoT-enabled production monitoring</li>
+                            <li>Predictive maintenance systems</li>
+                            <li>Lean manufacturing principles</li>
+                            <li>Continuous improvement programs</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-details-image">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Manufacturing Services" class="service-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="services-cta">
+        <div class="services-cta-container">
+            <div class="services-cta-content">
+                <h2 class="services-cta-title">Ready to Get Started?</h2>
+                <p class="services-cta-description">Let's discuss how Trivium can help transform your business with our expert services.</p>
+                <div class="services-cta-buttons">
+                    <a href="index.html#contact" class="cta-button primary">Get in Touch</a>
+                    <a href="index.html" class="cta-button secondary">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">Trivium</div>
+                    <p class="footer-description">We drive the future with efficient and creative solutions in construction, trading, and manufacturing. Based in Riyadh, Saudi Arabia.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#construction-details">Construction</a></li>
+                        <li><a href="#trading-details">Trading</a></li>
+                        <li><a href="#manufacturing-details">Manufacturing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://linkedin.com/company/trivium" target="_blank" rel="noopener">LinkedIn</a></li>
+                        <li><a href="https://twitter.com/trivium" target="_blank" rel="noopener">Twitter</a></li>
+                        <li><a href="https://github.com/trivium" target="_blank" rel="noopener">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Trivium. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../scripts/services.js"></script>
+</body>
+</html>

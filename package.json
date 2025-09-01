@@ -1,0 +1,38 @@
+{
+  "name": "trivium-website",
+  "version": "1.0.0",
+  "description": "Trivium - Building a Better Future. Modern website with responsive design and dynamic content.",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build process needed for static site'",
+    "deploy": "echo 'Deploy to your hosting platform'"
+  },
+  "keywords": [
+    "trivium",
+    "construction",
+    "trading",
+    "manufacturing",
+    "website",
+    "responsive",
+    "modern"
+  ],
+  "author": "Trivium Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trivium/website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/trivium/website/issues"
+  },
+  "homepage": "https://trivium-demo.netlify.app",
+  "devDependencies": {},
+  "dependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
