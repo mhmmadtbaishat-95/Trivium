@@ -91,8 +91,7 @@ class ContentManager {
         // Render testimonials
         this.renderTestimonials();
         
-        // Render stats
-        this.renderStats();
+
         
         // Render contact
         this.renderContact();
@@ -191,7 +190,6 @@ class ContentManager {
         if (servicesGrid && services.items) {
             servicesGrid.innerHTML = services.items.map(service => `
                 <div class="service-card loading">
-                    <div class="service-number">${service.number}</div>
                     <h3 class="service-title">${service.title}</h3>
                     <p class="service-description">${service.description}</p>
                     <a href="${service.link.href}" class="service-link">
@@ -237,22 +235,7 @@ class ContentManager {
         }
     }
 
-    renderStats() {
-        if (!this.content?.stats) return;
-        
-        const stats = this.content.stats;
-        
-        // Update stats grid
-        const statsGrid = document.querySelector('.stats-grid');
-        if (statsGrid && stats.items) {
-            statsGrid.innerHTML = stats.items.map(stat => `
-                <div class="stat-item loading" data-target="${stat.number}">
-                    <div class="stat-number">0</div>
-                    <div class="stat-label">${stat.label}</div>
-                </div>
-            `).join('');
-        }
-    }
+
 
     renderContact() {
         if (!this.content?.contact) return;
